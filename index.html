@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Action Catholique Française</title>
-    
+
     <!-- Balise de vérification Google Search Console -->
     <meta name="google-site-verification" content="4h7DosGN4NGVKHP7uwoJp1KRIu5h_zD70ycpdFwFVq0" />
-    
+
     <!-- Informations pour Google (SEO & Nom du site) -->
     <meta name="description" content="Action Catholique Française : un site destiné aux personnes catholiques en recherche du meilleur candidat pour les élections présidentielles françaises de 2027.">
     <meta property="og:title" content="Action Catholique Française">
     <meta property="og:site_name" content="Action Catholique Française">
     <meta property="og:type" content="website">
-    
+
     <!-- Données structurées pour le nom du site dans Google -->
     <script type="application/ld+json">
     {
@@ -24,11 +24,11 @@
       "url": "https://action-catholique-francaise.github.io/Action-Catholique-Francaise/"
     }
     </script>
-    
-    <!-- Déclaration claire de l'icône carrée (Favicon) -->
+
+    <!-- Déclaration de l'icône carrée (Favicon) -->
     <link rel="icon" type="image/png" sizes="96x96" href="Croix icône 96.png">
     <link rel="apple-touch-icon" href="Croix icône 96.png">
-    
+
     <style>
         * {
             margin: 0;
@@ -50,15 +50,29 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.1);
             text-align: center;
         }
-        header h1 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            letter-spacing: 1px;
+        .header-brand {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
             margin-bottom: 0.5rem;
         }
+        .header-badge-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 6px;
+            background: white;
+            padding: 3px;
+            object-fit: contain;
+        }
+        header h1 {
+            font-size: 2.3rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
         header p {
-            font-size: 1.1rem;
-            opacity: 0.9;
+            font-size: 1.08rem;
+            opacity: 0.92;
             margin-bottom: 1.5rem;
         }
 
@@ -113,39 +127,43 @@
         .text-center {
             text-align: center;
         }
-        .image-container {
+        .hero-card {
             background: white;
-            padding: 15px;
-            border-radius: 12px;
-            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 6px 22px rgba(0,0,0,0.08);
             margin-bottom: 2rem;
-            display: inline-block;
-            max-width: 100%;
         }
-        .main-img {
-            max-width: 100%;
-            max-height: 450px;
-            width: auto;
-            height: auto;
-            border-radius: 8px;
+        .banner-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: center;
             display: block;
         }
-        .icon-section {
-            margin: 1.5rem 0;
-            text-align: center;
+        .hero-body {
+            padding: 1.75rem 1.5rem 2rem 1.5rem;
         }
-        .page-cross-icon {
-            width: 50px;
+        .hero-intro {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .cross-vertical-accent {
+            width: 28px;
             height: auto;
-            display: inline-block;
+            flex-shrink: 0;
+            opacity: 0.88;
         }
         .welcome-text {
-            font-size: 1.2rem;
-            line-height: 1.6;
-            color: #4a5568;
-            margin-top: 1rem;
+            font-size: 1.15rem;
+            line-height: 1.65;
+            color: #3d4852;
             font-weight: 500;
-            text-align: center;
+            text-align: left;
         }
 
         /* Compte à Rebours */
@@ -154,23 +172,34 @@
             border: 2px solid #e2e8f0;
             border-radius: 12px;
             padding: 1.5rem 1rem;
-            margin-top: 2.5rem;
+            margin-top: 2rem;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
             text-align: center;
         }
         .countdown-title {
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             font-weight: 600;
             color: #1b3b6f;
-            margin-bottom: 1rem;
+            margin-bottom: 0.35rem;
             text-transform: uppercase;
             letter-spacing: 0.5px;
+        }
+        .countdown-subtitle {
+            font-size: 0.92rem;
+            color: #64748b;
+            margin-bottom: 1.1rem;
         }
         .countdown {
             display: flex;
             justify-content: center;
             gap: 15px;
             flex-wrap: wrap;
+        }
+        .countdown-note {
+            margin-top: 1.1rem;
+            font-size: 0.95rem;
+            color: #475569;
+            font-weight: 500;
         }
         .time-block {
             background: #1b3b6f;
@@ -212,19 +241,21 @@
             align-items: center;
             border-right: 4px solid #f97316;
             padding: 1rem 1.5rem;
-            margin-top: 2.5rem;
+            margin-top: 2.2rem;
             background: #fafafa;
             border-radius: 8px;
             gap: 20px;
         }
         .signature-cross {
-            width: 60px;
+            width: 38px;
             height: auto;
+            flex-shrink: 0;
         }
         .signature-info {
             display: flex;
             flex-direction: column;
             gap: 6px;
+            text-align: left;
         }
         .signature-info strong {
             font-size: 1.1rem;
@@ -315,8 +346,36 @@
             text-align: center;
             margin-top: auto;
         }
+        .footer-inner {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .footer-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 4px;
+            background: white;
+            padding: 2px;
+            object-fit: contain;
+        }
 
         @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.75rem;
+            }
+            .banner-img {
+                height: 180px;
+            }
+            .hero-intro {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .welcome-text {
+                text-align: center;
+            }
             .form-grid {
                 grid-template-columns: 1fr;
             }
@@ -333,9 +392,12 @@
 <body>
 
     <header>
-        <h1>Action Catholique Française</h1>
+        <div class="header-brand">
+            <img src="Croix icône 96.png" alt="" aria-hidden="true" class="header-badge-icon">
+            <h1>Action Catholique Française</h1>
+        </div>
         <p>Bienvenue sur le site officiel de l'Action catholique française</p>
-        
+
         <!-- Navigation des Onglets -->
         <nav class="nav-tabs">
             <button class="tab-btn active" onclick="openTab(event, 'tab-accueil')">Accueil</button>
@@ -346,20 +408,21 @@
     <main>
         <!-- ONGLET 1 : ACCUEIL -->
         <div id="tab-accueil" class="tab-content active text-center">
-            <div class="image-container">
-                <img src="Croix icône.png" alt="Action Catholique Française" class="main-img">
+            <div class="hero-card">
+                <img src="croix 1.jpg" alt="Trois croix au coucher du soleil — Action Catholique Française" class="banner-img">
+                <div class="hero-body">
+                    <div class="hero-intro">
+                        <img src="Croix icône.png" alt="Croix Catholique" class="cross-vertical-accent">
+                        <p class="welcome-text">
+                            Le site de l'Action catholique française est destiné à des personnes catholiques en recherche du meilleur candidat pour les élections présidentielles françaises de 2027.
+                        </p>
+                    </div>
+                </div>
             </div>
-
-            <div class="icon-section">
-                <img src="Croix icône.png" alt="Croix Catholique" class="page-cross-icon">
-            </div>
-
-            <p class="welcome-text">
-                Le site de l'Action catholique française est destiné à des personnes catholiques en recherche du meilleur candidat pour les élections présidentielles françaises de 2027.
-            </p>
 
             <div class="countdown-box">
                 <div class="countdown-title">Ouverture du 1<sup>er</sup> tour de l'élection présidentielle 2027</div>
+                <div class="countdown-subtitle">Date officielle fixée au dimanche 11 avril 2027</div>
                 <div class="countdown">
                     <div class="time-block">
                         <span class="number" id="days">00</span>
@@ -378,6 +441,7 @@
                         <span class="label">Secondes</span>
                     </div>
                 </div>
+                <p class="countdown-note">Le second tour aura lieu le dimanche 25 avril 2027.</p>
             </div>
         </div>
 
@@ -418,7 +482,7 @@
                         <input type="text" id="prenom" name="prenom" required placeholder="Votre prénom">
                     </div>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="email">Adresse e-mail *</label>
                     <input type="email" id="email" name="email" required placeholder="exemple@domaine.com">
@@ -435,7 +499,10 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 Action Catholique Française. Tous droits réservés.</p>
+        <div class="footer-inner">
+            <img src="Croix icône 96.png" alt="" aria-hidden="true" class="footer-icon">
+            <span>&copy; 2026 Action Catholique Française. Tous droits réservés.</span>
+        </div>
     </footer>
 
     <script>
@@ -454,7 +521,7 @@
             evt.currentTarget.classList.add("active");
         }
 
-        const electionDate = new Date("April 18, 2027 08:00:00").getTime();
+        const electionDate = new Date("2027-04-11T08:00:00").getTime();
 
         function updateCountdown() {
             const now = new Date().getTime();
